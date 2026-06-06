@@ -18,8 +18,8 @@
  ****************************************************************************************************
  */
 
-#ifndef __SENSOR_H_
-#define __SENSOR_H_
+#ifndef __TEMP_SENSOR_H_
+#define __TEMP_SENSOR_H_
 
 #include "esp_err.h"
 #include <stdio.h>

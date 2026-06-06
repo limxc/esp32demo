@@ -1,4 +1,5 @@
 set(src_dirs
+            Camera
             IIC
             LCD
             LED
@@ -7,6 +8,7 @@ set(src_dirs
             XL9555)
 
 set(include_dirs
+            Camera
             IIC
             LCD
             LED
@@ -15,7 +17,9 @@ set(include_dirs
             XL9555)
 
 set(requires
-            driver)
+            driver
+            esp_lcd
+            esp32-camera)
 
 idf_component_register(SRC_DIRS ${src_dirs} INCLUDE_DIRS ${include_dirs} REQUIRES ${requires})
 
