@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "skills": {
+    "build-cmake": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-cmake/SKILL.md",
+      "computedHash": "a078c3d443fef751da63f397b501e4744ef6a1773c124140455a985c3ccc7daf"
+    },
+    "build-iar": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-iar/SKILL.md",
+      "computedHash": "6ae2335e097f7d25f2607fce3b346fc98c2e98b7711c2e5508cf71ad6470b4f5"
+    },
+    "build-idf": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-idf/SKILL.md",
+      "computedHash": "98ac60284d593229ffde0a4f0bc3fd9c2cd3cb4140d98eaf66dcb35b5da361c8"
+    },
+    "build-keil": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-keil/SKILL.md",
+      "computedHash": "91eff65686a75e83e15cdb4533b2e7e447fd00907288a4a6c306d4c2d2a4ab5a"
+    },
+    "build-makefile": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-makefile/SKILL.md",
+      "computedHash": "501e868953f1d16a5fca88606642e5bf19c367cd3887fe9b0a425e1743c820aa"
+    },
+    "build-platformio": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/build-platformio/SKILL.md",
+      "computedHash": "ec1d5c1f70ca15643074da4a4de7736690d064f464d922c6426ef86c72b99bc7"
+    },
+    "can-debug": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/can-debug/SKILL.md",
+      "computedHash": "1328c833119fe5da4d2c7d629dacf48a5012d3f18a8339dfea3890df882be363"
+    },
+    "debug-gdb-openocd": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/debug-gdb-openocd/SKILL.md",
+      "computedHash": "0dc8e742bd767856a184efaf473bc178deb05e79190c8849ec7b18134e4b37d1"
+    },
+    "debug-jlink": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/debug-jlink/SKILL.md",
+      "computedHash": "b96059b68b59398b3eefb22f5fee4a5fd6781d1d6cf4e066febda84dcc35d175"
+    },
+    "debug-platformio": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/debug-platformio/SKILL.md",
+      "computedHash": "749ba310a4e58ddb492452cd1f2845a5fa719432bedcd7dc9572b7c88e3b4c7f"
+    },
+    "flash-idf": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/flash-idf/SKILL.md",
+      "computedHash": "22dfa86bbd5ce18255002fa7217260b7a001ac3eeb0d3f0156ad87508254cb58"
+    },
+    "flash-jlink": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/flash-jlink/SKILL.md",
+      "computedHash": "8ac61408990466391294e11dee26670b72cfda826fbb7d15a315405eb566093a"
+    },
+    "flash-keil": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/flash-keil/SKILL.md",
+      "computedHash": "aed4827e8449701b505bb6e14059e9ecf7a1fe7abbf9737e4430a915b202e294"
+    },
+    "flash-openocd": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/flash-openocd/SKILL.md",
+      "computedHash": "eca6617786260a751a4dbfeefac34ce5c86ef650f1b2096536ea86d43a5fa5ee"
+    },
+    "flash-platformio": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/flash-platformio/SKILL.md",
+      "computedHash": "8d838cddd01e316f3dcebe4f15729a1b90fb0a4eafd6a5ae1f32cb7582952211"
+    },
+    "memory-analysis": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/memory-analysis/SKILL.md",
+      "computedHash": "401b08039d61f693ae7b596d59b1f358085bc439c004fd990814663c492e5259"
+    },
+    "modbus-debug": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/modbus-debug/SKILL.md",
+      "computedHash": "7aa6179b049a37455a8ced41ed547812d3cfebb5fd091990e5674ed543da50c1"
+    },
+    "peripheral-driver": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/peripheral-driver/SKILL.md",
+      "computedHash": "0f43f0a247e0c7ae07d05ba87d9bd74898290c0bc62115f59e396a7612c527b8"
+    },
+    "rtos-debug": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/rtos-debug/SKILL.md",
+      "computedHash": "30737b9ad6a727359865e3247205e0c231ec2ef89820a78cf25f2abdea469858"
+    },
+    "serial-monitor": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/serial-monitor/SKILL.md",
+      "computedHash": "72db6462ec500949b51f7ebbc83c03cc91dde1cc8ed82b08e8402ea461f9eb8a"
+    },
+    "static-analysis": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/static-analysis/SKILL.md",
+      "computedHash": "eddf5e63dc952ef71cc5de5a001c0d91003f87ed2884a16e5a7a45df886570f7"
+    },
+    "stm32-hal-development": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/stm32-hal-development/SKILL.md",
+      "computedHash": "666da7461bfbb8cba661e48f9682c9bbcf6002c6f1b262ea7b1436076cdf60fd"
+    },
+    "visa-debug": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/visa-debug/SKILL.md",
+      "computedHash": "602f4da185633224ecfa261674d2fb13c75ee47c31a904cbc2de56e61d047da5"
+    },
+    "workflow": {
+      "source": "LeoKemp223/embed-ai-tool",
+      "sourceType": "github",
+      "skillPath": "skills/workflow/SKILL.md",
+      "computedHash": "4d6324841c547bde7ab83021b11cc69c19d075952b3483a90bc0df5f39d34eb8"
+    }
+  }
+}
